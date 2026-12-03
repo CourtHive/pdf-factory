@@ -1,10 +1,10 @@
 import { describe, it, expect } from 'vitest';
 import { writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { extractParticipantData } from '../../core/extractParticipantData';
 import { generateSignInSheetPDF } from '../../generators/signInSheet';
 import { generateMatchCardPDF, type MatchCardData } from '../../generators/matchCard';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 
 const REGIONAL_CHAMPIONSHIP = 'Regional Championship';
 const OUTPUT_DIR = resolve(__dirname, '../__output__');

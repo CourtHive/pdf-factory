@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/html';
-import { mocksEngine, tournamentEngine, participantRoles } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine, participantRoles } from 'competition-factory';
 import { generateFactSheet } from '../generators/factSheet';
 import { buildHeaderFromTournament } from '../composition/tournamentBridge';
 import { FACT_SHEET_CATALOG } from '../config/factSheetCatalog';

@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/html';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { structureToDrawData, findStructure } from '../core/drawsDataToDrawData';
 import { generateTraditionalDrawPDF, generateSplitDrawPDF } from '../generators/drawPDF';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { PRESETS } from '../config/formatPresets';
 import type { HeaderLayout } from '../config/types';
 

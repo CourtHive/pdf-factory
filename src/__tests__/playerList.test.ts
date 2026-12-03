@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { extractParticipantData } from '../core/extractParticipantData';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { generatePlayerListPDF } from '../generators/playerList';
 
 const OUTPUT_DIR = resolve(__dirname, '__output__');

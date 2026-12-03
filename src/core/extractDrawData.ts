@@ -1,7 +1,7 @@
 import { participantName, nationality, formatScore, roundName } from '../utils/primitives';
 import { sideOrderedDrawPositions } from './sideOrderedDrawPositions';
 import { resolveWinnerDrawPosition } from './winnerDrawPosition';
-import { matchUpGovernor } from 'tods-competition-factory';
+import { matchUpGovernor } from 'competition-factory';
 
 export interface DrawSlot {
   drawPosition: number;
