@@ -15,7 +15,7 @@
  *
  * `sides` is authoritative because the factory builds it from the ORDERED positions, preserving the
  * empty slot (`[[1, undefined], [2, 4]]`) that `drawPositions` discards — see
- * `addMatchUpContext.ts` in `tods-competition-factory`, which maps ordered positions with
+ * `addMatchUpContext.ts` in `competition-factory`, which maps ordered positions with
  * `sideNumber = index + 1`.
  *
  * When `sides` is absent — `extractDrawData` reads a raw `drawDefinition`, which carries none — a

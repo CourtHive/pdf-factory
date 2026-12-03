@@ -9,7 +9,7 @@
  * Usage:
  * ```typescript
  * import { resolveCompositionConfig, executePrint } from 'pdf-factory';
- * import { tournamentEngine } from 'tods-competition-factory';
+ * import { tournamentEngine } from 'competition-factory';
  *
  * const composition = resolveCompositionConfig({ providerConfig, tournamentRecord, printType: 'schedule' });
  * const result = executePrint(

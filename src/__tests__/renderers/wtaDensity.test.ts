@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'fs';
 import { resolve } from 'path';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { extractDrawData } from '../../core/extractDrawData';
 import { renderTraditionalDraw } from '../../renderers/traditionalDraw';
 import { renderSeedingsFooter, measureSeedingsHeight } from '../../composition/seedingsFooter';

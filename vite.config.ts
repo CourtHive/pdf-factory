@@ -25,7 +25,7 @@ export default defineConfig({
       },
     },
     rollupOptions: {
-      external: ['tods-competition-factory', 'jspdf', 'jspdf-autotable'],
+      external: ['competition-factory', 'jspdf', 'jspdf-autotable'],
     },
     sourcemap: true,
   },

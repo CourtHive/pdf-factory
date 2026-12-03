@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { extractCourtCardData } from '../core/extractCourtCardData';
 import { generateCourtCardPDF } from '../generators/courtCard';
 
@@ -14,7 +14,6 @@ describe('Court Card PDF', () => {
       drawProfiles: [{ drawSize: 16 }],
       venueProfiles: [{ courtsCount: 4, venueName: 'Center Club' }],
       completeAllMatchUps: false,
-      scheduleCompletedMatchUps: true,
       autoSchedule: true,
       setState: true,
     });

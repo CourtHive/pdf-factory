@@ -1,12 +1,12 @@
 import { describe, it, expect } from 'vitest';
 import { writeFileSync, readFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
-import { tournamentEngine } from 'tods-competition-factory';
 import { extractDrawData } from '../core/extractDrawData';
 import { extractParticipantData } from '../core/extractParticipantData';
 import { generateDrawSheetPDF } from '../generators/drawSheet';
 import { generatePlayerListPDF } from '../generators/playerList';
 import { hasTodsFixture, FIXTURES_DIR } from './fixtureGuard';
+import { tournamentEngine } from 'competition-factory';
 
 const OUTPUT_DIR = resolve(__dirname, '__output__');
 mkdirSync(OUTPUT_DIR, { recursive: true });

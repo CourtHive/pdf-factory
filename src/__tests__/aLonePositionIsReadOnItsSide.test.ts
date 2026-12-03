@@ -1,5 +1,5 @@
 import { sideOrderedDrawPositions } from '../core/sideOrderedDrawPositions';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { structureToDrawData } from '../core/drawsDataToDrawData';
 import { extractDrawData } from '../core/extractDrawData';
 import { describe, it, expect } from 'vitest';
