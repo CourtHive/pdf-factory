@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/CourtHive/pdf-factory/compare/v1.1.16...v2.0.0) (2026-12-10)
+
+
+### ⚠ BREAKING CHANGES
+
+* the peer dependency is now `competition-factory` `^8.0.0` in place of `tods-competition-factory` `^7.1.0`.
+
+### Features
+
+* depend on competition-factory 8.0 ([#290](https://github.com/CourtHive/pdf-factory/issues/290)) ([884b026](https://github.com/CourtHive/pdf-factory/commit/884b0267d87cc8db23c4272df7140dc2675546de))
+
 ## [1.1.16](https://github.com/CourtHive/pdf-factory/compare/v1.1.15...v1.1.16) (2026-11-28)
 
 
