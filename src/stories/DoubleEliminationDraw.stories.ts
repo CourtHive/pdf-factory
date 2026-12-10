@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/html';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { generateDoubleEliminationPDF } from '../generators/drawPDF';
 import type { DoubleEliminationData } from '../renderers/doubleEliminationDraw';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import type { DrawData } from '../core/extractDrawData';
 import { structureToDrawData, findStructure } from '../core/drawsDataToDrawData';
 import { PRESETS } from '../config/formatPresets';
