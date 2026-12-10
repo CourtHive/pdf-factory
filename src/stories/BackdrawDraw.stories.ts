@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/html';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { structureToDrawData, findStructure } from '../core/drawsDataToDrawData';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { generateBackdrawPDF } from '../generators/drawPDF';
 import type { BackdrawData } from '../renderers/backdrawDraw';
 import type { DrawData } from '../core/extractDrawData';

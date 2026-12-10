@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/html';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { structureToDrawData, findStructure } from '../core/drawsDataToDrawData';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { generateTraditionalDrawPDF } from '../generators/drawPDF';
 import type { HeaderLayout, FooterLayout, HeaderConfig, FooterConfig } from '../config/types';
 import { COMPOSITION_CATALOG } from '../config/compositionCatalog';

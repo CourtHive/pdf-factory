@@ -35,7 +35,7 @@
       "schedule": ["before 6am on monday"]
     },
     {
-      "matchPackageNames": ["tods-competition-factory"],
+      "matchPackageNames": ["competition-factory"],
       "enabled": false
     },
     {

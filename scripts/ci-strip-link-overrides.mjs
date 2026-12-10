@@ -1,6 +1,6 @@
 // Remove ONLY `link:` overrides, so CI resolves the PUBLISHED dependency.
 //
-// CI has no sibling checkout, so `tods-competition-factory: link:../factory` cannot resolve
+// CI has no sibling checkout, so `competition-factory: link:../factory` cannot resolve
 // there. Stripping it is not merely a workaround: it makes the gate exercise what consumers
 // actually install (devDependency 6.37.2, peer ^6.0.0) rather than whatever happens to be in
 // the neighbouring working tree.

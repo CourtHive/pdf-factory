@@ -8,7 +8,7 @@
  * mocksEngine output shape shifts.
  */
 import { describe, it, expect } from 'vitest';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { executePrint } from '../composition/printDispatcher';
 import { extractScheduleData } from '../core/extractScheduleData';
 import { extractParticipantData } from '../core/extractParticipantData';

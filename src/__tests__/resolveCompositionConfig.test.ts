@@ -1,5 +1,5 @@
 import { resolveCompositionConfig } from '../composition/resolveCompositionConfig';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import type { CompositionConfig } from '../composition/editorTypes';
 import { describe, it, expect } from 'vitest';
 

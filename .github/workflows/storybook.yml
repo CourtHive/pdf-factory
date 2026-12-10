@@ -46,7 +46,7 @@ jobs:
       - name: Install dependencies
         run: |
           pnpm install --no-frozen-lockfile
-          pnpm add tods-competition-factory@latest
+          pnpm add competition-factory@latest
 
       - run: pnpm build-storybook
         env:
