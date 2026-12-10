@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { extractDrawData } from '../../core/extractDrawData';
 import { renderDoubleEliminationDraw, type DoubleEliminationData } from '../../renderers/doubleEliminationDraw';
 import { createDoc, getPageRegions } from '../../composition/page';

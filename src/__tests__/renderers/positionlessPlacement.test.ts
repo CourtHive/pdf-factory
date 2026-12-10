@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { extractDrawData } from '../../core/extractDrawData';
 import { splitDraw } from '../../renderers/drawSplitter';
 import { positionlessPartitionIndex } from '../../renderers/positionlessPlacement';

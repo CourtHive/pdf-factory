@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/html';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { extractRoundRobinData } from '../core/extractRoundRobinData';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { renderRoundRobinGroup } from '../renderers/roundRobinDraw';
 import { createDoc, getPageRegions } from '../composition/page';
 import { renderHeader } from '../composition/headerLayouts';

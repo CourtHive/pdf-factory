@@ -133,7 +133,7 @@ PDF blob</code></pre>
 
     <h2>End-to-end example</h2>
     <pre style="background:#f5f5f5;padding:12px;border-radius:4px;overflow-x:auto;font-size:13px;line-height:1.4"><code>import { resolveCompositionConfig, executePrint } from 'pdf-factory';
-import { tournamentEngine } from 'tods-competition-factory';
+import { tournamentEngine } from 'competition-factory';
 
 // 1. Resolve the composition for this print
 const composition = resolveCompositionConfig({
@@ -164,7 +164,7 @@ if (result.success && result.blob) {
         <th style="padding:6px 12px;border-bottom:2px solid #ddd">Role</th>
       </tr></thead>
       <tbody>
-        <tr><td style="padding:6px 12px;border-bottom:1px solid #eee"><code>tods-competition-factory</code></td><td style="padding:6px 12px;border-bottom:1px solid #eee"><code>POLICY_TYPE_PRINT</code> constant and <code>attachPolicies</code>, which store a print policy in an element's <code>appliedPolicies</code></td></tr>
+        <tr><td style="padding:6px 12px;border-bottom:1px solid #eee"><code>competition-factory</code></td><td style="padding:6px 12px;border-bottom:1px solid #eee"><code>POLICY_TYPE_PRINT</code> constant and <code>attachPolicies</code>, which store a print policy in an element's <code>appliedPolicies</code></td></tr>
         <tr><td style="padding:6px 12px;border-bottom:1px solid #eee"><code>competition-factory-server</code></td><td style="padding:6px 12px;border-bottom:1px solid #eee"><code>providerConfigSettings.policies.printPolicies</code> — provider default storage. Treated as opaque blob</td></tr>
         <tr><td style="padding:6px 12px;border-bottom:1px solid #eee"><code>competition-factory-server/admin-client</code></td><td style="padding:6px 12px;border-bottom:1px solid #eee">Provider settings editor with the Print Configuration section that authors the provider default</td></tr>
         <tr><td style="padding:6px 12px;border-bottom:1px solid #eee"><code>courthive-components</code></td><td style="padding:6px 12px;border-bottom:1px solid #eee"><code>createPrintCompositionEditor</code> — the reusable editor element embedded above</td></tr>

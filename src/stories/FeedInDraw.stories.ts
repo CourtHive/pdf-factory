@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/html';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { structureToDrawData } from '../core/drawsDataToDrawData';
 import { generateFeedInDrawPDF } from '../generators/drawPDF';
 import { PRESETS } from '../config/formatPresets';

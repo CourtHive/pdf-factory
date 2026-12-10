@@ -24,7 +24,7 @@ won't survive an npm install.)
 ### Generate a draw sheet
 
 ```typescript
-import { tournamentEngine } from 'tods-competition-factory';
+import { tournamentEngine } from 'competition-factory';
 import { generateDrawPDF } from 'pdf-factory';
 
 // Load a TODS tournament record
@@ -201,7 +201,7 @@ To run parser tests locally, populate `fixtures/reference/` with PDF files (see 
 ## Dependencies
 
 - [jsPDF](https://github.com/parallax/jsPDF) + [jspdf-autotable](https://github.com/simonbengtsson/jsPDF-AutoTable) — PDF generation
-- [tods-competition-factory](https://github.com/CourtHive/competition-factory) — tournament data structures and engine
+- [competition-factory](https://github.com/CourtHive/competition-factory) — tournament data structures and engine
 - [pdf2json](https://github.com/nicbou/pdf2json) — PDF parsing (parser entry point only)
 
 ## License

@@ -9,7 +9,6 @@
  *   venueProfiles[]: { courtsCount, venueName }
  *   participantsProfile: { participantsCount }
  *   completeAllMatchUps: boolean
- *   scheduleCompletedMatchUps: boolean
  *   autoSchedule: boolean
  *   setState: true  (always use this)
  *
@@ -20,7 +19,7 @@
 import { describe, it, expect } from 'vitest';
 import { writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 
 import { extractDrawData } from '../core/extractDrawData';
 import { extractRoundRobinData } from '../core/extractRoundRobinData';
@@ -298,7 +297,6 @@ describe('Showcase: Schedules', () => {
       drawProfiles: [{ drawSize: 32 }],
       venueProfiles: [{ courtsCount: 8, venueName: 'National Tennis Center' }],
       autoSchedule: true,
-      scheduleCompletedMatchUps: true,
       completeAllMatchUps: false,
     });
 
@@ -333,7 +331,6 @@ describe('Showcase: Court Cards', () => {
       drawProfiles: [{ drawSize: 16 }],
       venueProfiles: [{ courtsCount: 4, venueName: 'Center Club' }],
       autoSchedule: true,
-      scheduleCompletedMatchUps: true,
       completeAllMatchUps: false,
     });
 
