@@ -1,9 +1,9 @@
 import { describe, it, expect } from 'vitest';
 import { writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { extractScheduleData } from '../../core/extractScheduleData';
 import { generateOrderOfPlayPDF } from '../../generators/orderOfPlay';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { pdf } from 'pdf-to-img';
 
 const OUTPUT_DIR = resolve(__dirname, '../__output__');
@@ -14,7 +14,6 @@ function setupScheduledTournament(drawSize: number, courtsCount: number) {
     drawProfiles: [{ drawSize, eventName: 'Singles' }],
     venueProfiles: [{ courtsCount, venueName: 'Main Venue' }],
     autoSchedule: true,
-    scheduleCompletedMatchUps: true,
     completeAllMatchUps: false,
     setState: true,
   });

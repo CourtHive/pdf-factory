@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { executePrint } from '../composition/printDispatcher';
 import { composeOrderOfPlayOptions } from '../composition/composeOrderOfPlayOptions';
 
@@ -8,7 +8,6 @@ function setupScheduledTournament(drawSize = 16, courtsCount = 4) {
     drawProfiles: [{ drawSize, eventName: 'Singles' }],
     venueProfiles: [{ courtsCount, venueName: 'Main Venue' }],
     autoSchedule: true,
-    scheduleCompletedMatchUps: true,
     completeAllMatchUps: false,
     setState: true,
   });

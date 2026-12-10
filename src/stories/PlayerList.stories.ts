@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/html';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { extractParticipantData } from '../core/extractParticipantData';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { generatePlayerListPDF } from '../generators/playerList';
 
 interface PlayerListArgs {

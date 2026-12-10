@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { resolve } from 'path';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { comparePdfToSnapshot, comparetwoPdfs } from '../../comparison/visualCompare';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { extractDrawData } from '../../core/extractDrawData';
 import { renderTraditionalDraw } from '../../renderers/traditionalDraw';
 import { createDoc, getPageRegions } from '../../composition/page';

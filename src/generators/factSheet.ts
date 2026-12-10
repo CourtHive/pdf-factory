@@ -405,7 +405,7 @@ const SECTION_RENDERERS: Record<FactSheetSectionType, (doc: jsPDF, record: any, 
 /**
  * Generate a structured tournament fact sheet PDF.
  *
- * @param tournamentRecord - Full tournament record from tods-competition-factory
+ * @param tournamentRecord - Full tournament record from competition-factory
  * @param options - Template selection and section overrides
  * @returns jsPDF document
  */

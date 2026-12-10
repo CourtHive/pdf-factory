@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { writeFileSync, mkdirSync } from 'fs';
 import { resolve } from 'path';
-import { mocksEngine, tournamentEngine } from 'tods-competition-factory';
 import { extractConsolationStructures, renderConsolationDraw } from '../../renderers/consolationDraw';
+import { mocksEngine, tournamentEngine } from 'competition-factory';
 import { createDoc, getPageRegions } from '../../composition/page';
 import { renderHeader } from '../../composition/headerLayouts';
 import { measureFooterHeight } from '../../composition/footerLayouts';
