@@ -110,7 +110,7 @@
     "pngjs": "^7.0.0",
     "prettier": "^3.8.1",
     "storybook": "^11.0.0",
-    "competition-factory": "8.0.0",
+    "competition-factory": "8.0.1",
     "typescript": "^6.0.2",
     "unplugin-dts": "^1.0.0",
     "vite": "^8.0.3",
