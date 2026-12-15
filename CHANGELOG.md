@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.2](https://github.com/CourtHive/pdf-factory/compare/v2.0.1...v2.0.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update competition-factory to 8.1.0 ([#300](https://github.com/CourtHive/pdf-factory/issues/300)) ([9235db6](https://github.com/CourtHive/pdf-factory/commit/9235db680e872c6d7d616201cc827d0bddcb8f49))
+* **deps:** update competition-factory to 8.1.1 ([#302](https://github.com/CourtHive/pdf-factory/issues/302)) ([49e2152](https://github.com/CourtHive/pdf-factory/commit/49e21526ec942f5ed44f619eb91e18a7b2413f90))
+* **deps:** update competition-factory to 8.2.0 ([#305](https://github.com/CourtHive/pdf-factory/issues/305)) ([d36bbda](https://github.com/CourtHive/pdf-factory/commit/d36bbda370298bd2bee91e6672728c4e190db6f4))
+* **deps:** update competition-factory to 8.3.0 ([#308](https://github.com/CourtHive/pdf-factory/issues/308)) ([0871ffb](https://github.com/CourtHive/pdf-factory/commit/0871ffb1fbe428936d3d4cab6225a6af21707c51))
+* **deps:** update competition-factory to 8.3.1 ([#309](https://github.com/CourtHive/pdf-factory/issues/309)) ([34df482](https://github.com/CourtHive/pdf-factory/commit/34df4824bd2854079264cc28b4f6bd71fce94cd4))
+* **deps:** update competition-factory to 8.3.2 ([#310](https://github.com/CourtHive/pdf-factory/issues/310)) ([0dbe18e](https://github.com/CourtHive/pdf-factory/commit/0dbe18e75c8976dbfc1f667b5caf5a449f844a4e))
+
+
+### Documentation
+
+* **readme:** point agents and integrators to the factory skills ([#303](https://github.com/CourtHive/pdf-factory/issues/303)) ([83c2e33](https://github.com/CourtHive/pdf-factory/commit/83c2e33eea05a4874b90eea675daf728c2c63b88))
+
 ## [2.0.1](https://github.com/CourtHive/pdf-factory/compare/v2.0.0...v2.0.1) (2026-12-10)
 
 
