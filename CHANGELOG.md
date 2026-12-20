@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.4](https://github.com/CourtHive/pdf-factory/compare/v2.0.3...v2.0.4) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update competition-factory to 8.5.0 ([#318](https://github.com/CourtHive/pdf-factory/issues/318)) ([44cb5c2](https://github.com/CourtHive/pdf-factory/commit/44cb5c24f3b73c25050f35a1f62f10fa755bdbba))
+* **deps:** update competition-factory to 8.6.0 ([#320](https://github.com/CourtHive/pdf-factory/issues/320)) ([658487a](https://github.com/CourtHive/pdf-factory/commit/658487a1a9b16461ad1b39144898e33488fe1dfa))
+
 ## [2.0.3](https://github.com/CourtHive/pdf-factory/compare/v2.0.2...v2.0.3) (2026-12-16)
 
 
